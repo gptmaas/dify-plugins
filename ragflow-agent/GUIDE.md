@@ -97,7 +97,8 @@ Study these examples to understand plugin implementation:
 1. Copy `.env.example` to `.env` and configure:
    ```
    INSTALL_METHOD=remote
-   REMOTE_INSTALL_URL=debug.dify.ai:5003
+   REMOTE_INSTALL_HOST=debug.dify.ai
+   REMOTE_INSTALL_PORT=5003
    REMOTE_INSTALL_KEY=your-debug-key
    ```
 
