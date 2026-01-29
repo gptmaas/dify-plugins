@@ -1,0 +1,34 @@
+identity:
+  name: "ragflow-agent"
+  author: "gptmaas"
+  label:
+    en_US: "ragflow-agent"
+    zh_Hans: "ragflow-agent"
+    pt_BR: "ragflow-agent"
+    ja_JP: "ragflow-agent"
+description:
+  human:
+    en_US: "访问ragflow的agent相关API"
+    zh_Hans: "访问ragflow的agent相关API"
+    pt_BR: "访问ragflow的agent相关API"
+    ja_JP: "访问ragflow的agent相关API"
+  llm: "访问ragflow的agent相关API"
+parameters:
+  - name: query
+    type: string
+    required: true
+    label:
+      en_US: Query string
+      zh_Hans: 查询语句
+      pt_BR: Query string
+      ja_JP: クエリ文字列
+    human_description:
+      en_US: "访问ragflow的agent相关API"
+      zh_Hans: "访问ragflow的agent相关API"
+      pt_BR: "访问ragflow的agent相关API"
+      ja_JP: "访问ragflow的agent相关API"
+    llm_description: "访问ragflow的agent相关API"
+    form: llm
+extra:
+  python:
+    source: tools/ragflow-agent.py
