@@ -1,33 +1,38 @@
 identity:
-  name: "ragflow-agent"
+  name: "ragflow-agent-api"
   author: "gptmaas"
   label:
-    en_US: "ragflow-agent"
-    zh_Hans: "ragflow-agent"
-    pt_BR: "ragflow-agent"
-    ja_JP: "ragflow-agent"
+    en_US: "ragflow-agent-api"
+    zh_Hans: "ragflow-agent-api"
+    pt_BR: "ragflow-agent-api"
+    ja_JP: "ragflow-agent-api"
 description:
   human:
-    en_US: "访问ragflow的agent相关API"
-    zh_Hans: "访问ragflow的agent相关API"
-    pt_BR: "访问ragflow的agent相关API"
-    ja_JP: "访问ragflow的agent相关API"
-  llm: "访问ragflow的agent相关API"
+    en_US: "调用ragflow的agent API"
+    zh_Hans: "调用ragflow的agent API"
+    pt_BR: "调用ragflow的agent API"
+    ja_JP: "调用ragflow的agent API"
+  llm: "调用ragflow的agent API，实现对ragflow知识库/知识图谱的检索"
 parameters:
-  - name: query
+  - name: question
     type: string
     required: true
     label:
-      en_US: Query string
-      zh_Hans: 查询语句
-      pt_BR: Query string
-      ja_JP: クエリ文字列
+      en_US: Question
+      zh_Hans: 问题
     human_description:
-      en_US: "访问ragflow的agent相关API"
-      zh_Hans: "访问ragflow的agent相关API"
-      pt_BR: "访问ragflow的agent相关API"
-      ja_JP: "访问ragflow的agent相关API"
-    llm_description: "访问ragflow的agent相关API"
+      en_US: User question
+      zh_Hans: 用户提出的问题
+    form: llm
+  - name: session_id
+    type: string
+    required: false
+    label:
+      en_US: Session ID
+      zh_Hans: 会话 ID
+    human_description:
+      en_US: Session ID for conversation context
+      zh_Hans: 用于维持会话上下文的 Session ID
     form: llm
 extra:
   python:
